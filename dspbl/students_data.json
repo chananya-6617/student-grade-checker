@@ -1,0 +1,200 @@
+[
+  {
+    "roll": "601",
+    "name": "SAHIL",
+    "marks": 98.0,
+    "grade": "A"
+  },
+  {
+    "roll": "602",
+    "name": "SAM",
+    "marks": 90.0,
+    "grade": "A"
+  },
+  {
+    "roll": "603",
+    "name": "RAM",
+    "marks": 80.0,
+    "grade": "B"
+  },
+  {
+    "roll": "604",
+    "name": "SIYA",
+    "marks": 96.0,
+    "grade": "A"
+  },
+  {
+    "roll": "605",
+    "name": "NIKHIL",
+    "marks": 90.0,
+    "grade": "A"
+  },
+  {
+    "roll": "606",
+    "name": "AMOGH",
+    "marks": 89.0,
+    "grade": "B"
+  },
+  {
+    "roll": "607",
+    "name": "SNEHA",
+    "marks": 76.0,
+    "grade": "C"
+  },
+  {
+    "roll": "608",
+    "name": "TANU",
+    "marks": 66.0,
+    "grade": "D"
+  },
+  {
+    "roll": "609",
+    "name": "RIYA",
+    "marks": 56.0,
+    "grade": "F"
+  },
+  {
+    "roll": "610",
+    "name": "SREEJA",
+    "marks": 45.0,
+    "grade": "F"
+  },
+  {
+    "roll": "611",
+    "name": "SPURTHI",
+    "marks": 89.5,
+    "grade": "B"
+  },
+  {
+    "roll": "612",
+    "name": "TRISHA",
+    "marks": 49.0,
+    "grade": "F"
+  },
+  {
+    "roll": "613",
+    "name": "AFROZ",
+    "marks": 76.8,
+    "grade": "C"
+  },
+  {
+    "roll": "614",
+    "name": "GOTHAM",
+    "marks": 88.9,
+    "grade": "B"
+  },
+  {
+    "roll": "615",
+    "name": "AKHIL",
+    "marks": 60.0,
+    "grade": "D"
+  },
+  {
+    "roll": "616",
+    "name": "VAMP",
+    "marks": 78.0,
+    "grade": "C"
+  },
+  {
+    "roll": "617",
+    "name": "RAMCHARAN",
+    "marks": 90.0,
+    "grade": "A"
+  },
+  {
+    "roll": "618",
+    "name": "ANISH",
+    "marks": 52.0,
+    "grade": "F"
+  },
+  {
+    "roll": "619",
+    "name": "VAISHNAVI",
+    "marks": 97.7,
+    "grade": "A"
+  },
+  {
+    "roll": "620",
+    "name": "SAHASRA",
+    "marks": 88.2,
+    "grade": "B"
+  },
+  {
+    "roll": "621",
+    "name": "LIKITHA",
+    "marks": 68.0,
+    "grade": "D"
+  },
+  {
+    "roll": "622",
+    "name": "JYOSHNA",
+    "marks": 75.5,
+    "grade": "C"
+  },
+  {
+    "roll": "623",
+    "name": "AKSHITHA",
+    "marks": 54.7,
+    "grade": "F"
+  },
+  {
+    "roll": "624",
+    "name": "JYOTHIRMAYEE",
+    "marks": 49.7,
+    "grade": "F"
+  },
+  {
+    "roll": "625",
+    "name": "SARA",
+    "marks": 62.2,
+    "grade": "D"
+  },
+  {
+    "roll": "626",
+    "name": "BHANU",
+    "marks": 85.0,
+    "grade": "B"
+  },
+  {
+    "roll": "627",
+    "name": "DHEERAJ",
+    "marks": 91.0,
+    "grade": "A"
+  },
+  {
+    "roll": "628",
+    "name": "LIKITH",
+    "marks": 66.0,
+    "grade": "D"
+  },
+  {
+    "roll": "629",
+    "name": "SATHWIK",
+    "marks": 79.0,
+    "grade": "C"
+  },
+  {
+    "roll": "630",
+    "name": "PRABHAS",
+    "marks": 23.0,
+    "grade": "F"
+  },
+  {
+    "roll": "631",
+    "name": "ARYAN",
+    "marks": 90.0,
+    "grade": "A"
+  },
+  {
+    "roll": "632",
+    "name": "ANANYA",
+    "marks": 100.0,
+    "grade": "A"
+  },
+  {
+    "roll": "665",
+    "name": "ROHIT",
+    "marks": 42.0,
+    "grade": "F"
+  }
+]
